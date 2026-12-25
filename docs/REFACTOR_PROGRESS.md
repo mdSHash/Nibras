@@ -3929,5 +3929,7 @@ both passed in the run before); visual 24 passed (with the approved shots); Ligh
 - **The film and the event text differ, on purpose:** the event says Salman suggested the trench and tells the story of
   Nuʿaym ibn Masʿud; the film leaves both out because their chains are weak («مرويات غزوة الخندق» pp. 142-143 and
   380-385). The event text was not changed.
+- **Copyright:** YouTube matched the closing recitation (al-Minshawi, Surat al-Ahzab) and claimed it: no effect on viewing
+  or on the channel, not a strike; it could take the ad income if the channel ever earns.
 - **Open, for Mostafa:** the script has not been reviewed by a scholar; the film shows veiled, unnamed Muslim fighters
   (PRD 14.4).
