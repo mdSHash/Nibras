@@ -130,9 +130,13 @@ export const eventSchema = z.strictObject({
   battleScenarioId: slug.optional().describe('Battle replay (`src/battlefield/scenarios`), e.g. `battle-of-badr`.'),
   battleVideo: z
     .strictObject({
-      provider: z.literal('youtube').describe('Where the video is hosted. Only `youtube` (unlisted, embeddable) for now.'),
+      provider: z.literal('youtube').describe('Where the video is hosted. Only `youtube` (public or unlisted, embeddable) for now.'),
       id: z.string().regex(/^[A-Za-z0-9_-]{11}$/, 'a YouTube video id (11 characters)').describe('The YouTube video id, e.g. `HCQru0jnWeA` from `https://youtu.be/HCQru0jnWeA`.'),
       durationSec: z.number().int().positive().describe('Length in whole seconds, rounded up; every caption must end by then.'),
+      captionsInPicture: z
+        .literal(true)
+        .optional()
+        .describe('Set when the captions are drawn in the video itself: the player then starts with its own captions off, so they do not show twice.'),
     })
     .optional()
     .describe(

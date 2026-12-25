@@ -3899,3 +3899,17 @@ both passed in the run before); visual 24 passed (with the approved shots); Ligh
 - **Search Console:** `sitemap.xml` re-submitted (it showed "Couldn't fetch" on its first day; the file serves 327
   URLs). 2 pages indexed, none excluded. Indexing requested for home, «تحدي اليوم», Badr and the conquest of Mecca
   (Google allows about 10 requests a day).
+
+#### The Uhud video (2026-12-25)
+
+- **On YouTube:** the Nibras channel (https://www.youtube.com/@Nibras-website) has its logo, banner, description and
+  link. Uhud is its first video, `ffSMi3b4fFg`, **public** (Mostafa: from now on every battle video goes there, public;
+  Badr stays unlisted where it is).
+- **On the site:** `battle-uhud` has a `battleVideo`, so the film replaces the replay in the panel and at
+  `/battle/battle-of-uhud/`, and its 15 script lines replace the replay's text in the chat KB.
+- **`captionsInPicture`** (new, optional): the film has its captions drawn in, so the player opens with its own off.
+- **Site copies differ from the delivery in two files:** `transcript.txt` gains the recitation line (copied from the
+  captions; the build needs it), and `sources.md` drops the status column, its notes moved into parentheses.
+- **Open, for Mostafa:** the film says Quraysh had 700 horsemen (a summary of the Awqaf site) and Ibn Hisham says 200;
+  the script has not been reviewed by a scholar; the recitation (al-Minshawi) has a copyright claim on YouTube with no
+  effect on viewing; the film shows veiled, unnamed Muslim fighters (PRD 14.4).

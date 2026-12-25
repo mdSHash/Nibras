@@ -2601,7 +2601,12 @@
       ],
       "battle": {
         "battleId": "uhud",
-        "scenarioId": "battle-of-uhud"
+        "scenarioId": "battle-of-uhud",
+        "video": {
+          "provider": "youtube",
+          "id": "ffSMi3b4fFg",
+          "captions": "d6ddd3c804581397"
+        }
       },
       "route": null,
       "narration": {

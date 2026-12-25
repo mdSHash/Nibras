@@ -52,3 +52,17 @@ test('a battle with a video opens it with Arabic controls and captions (stub vid
   await expect(page).toHaveURL(/\/event\/battle-badr\/$/);
   await expect(panelTitle(page)).toHaveText(badr.title);
 });
+
+test('a video with its captions in the picture opens with the player\'s captions off (stub video)', async ({ page }) => {
+  const uhud = eventById('battle-uhud');
+  await page.goto('./battle/battle-of-uhud/');
+  const player = page.getByRole('dialog', { name: uhud.title });
+  await expect(player).toBeVisible();
+  await expect(page.locator(`[data-fake-youtube="ffSMi3b4fFg"]`)).toBeAttached();
+
+  const band = page.getByTestId('video-captions');
+  await page.evaluate((t) => (window as unknown as { __fakeYouTube: { hold(t: number): void } }).__fakeYouTube.hold(t), 2);
+  await expect(band).toHaveText('');
+  await player.getByRole('button', { name: 'اعرض الترجمة' }).click();
+  await expect(band).not.toHaveText('');
+});

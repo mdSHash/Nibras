@@ -122,7 +122,9 @@ test.describe('«تحدي اليوم» tour @phone', () => {
     await page.getByRole('button', { name: 'إزاي ألعب؟' }).click();
     await page.getByRole('button', { name: 'اكتم الصوت' }).click();
     await readAllCards(page, 'game');
-    expect(network.audioRequests.filter((u) => u.startsWith('tour-'))).toEqual([]);
+    // The first card speaks as the tour opens, before it can be muted; no later card may.
+    const first = `tour-game-${TOURS.game.steps[0].id}.`;
+    expect(network.audioRequests.filter((u) => u.startsWith('tour-') && !u.startsWith(first))).toEqual([]);
     await page.locator('.cards .opt').first().click();
     await expect(page.locator('.cards .pc').first()).toBeVisible();
   });

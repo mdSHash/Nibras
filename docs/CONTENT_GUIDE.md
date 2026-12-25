@@ -110,14 +110,15 @@ from `/battle/<battleScenarioId>/`. The video is hosted on YouTube; the site sho
 Arabic controls and captions. The video file itself is not needed by the site (Mostafa keeps the
 originals); deliveries arrive in `Video/<battle>/`, which git ignores.
 
-1. Upload the video to YouTube as **unlisted**, with embedding allowed. Its id is the part after
+1. Upload the video to the Nibras YouTube channel as **public** (Badr is unlisted), with embedding allowed. Its id is the part after
    `youtu.be/`.
 2. Copy the three reviewed files, unchanged, into `content/battle-videos/<event id>/`:
    `captions.ar.vtt` (timed Arabic captions), `transcript.txt` (the narration script: one line per
    paragraph, each starting with its `[voice direction]`) and `sources.md` (the facts table: script
    line → claim → source). Copy the 1280×720 poster to `public/videos/<event id>/poster.jpg`.
 3. Add `battleVideo: { "provider": "youtube", "id": "…", "durationSec": … }` to the event (it must
-   have `isBattle: true` and a `battleScenarioId`).
+   have `isBattle: true` and a `battleScenarioId`). If the captions are drawn in the video itself, add
+   `"captionsInPicture": true`.
 4. Qur'an recitations: give each such cue an id, `quran-<surah>-<ayah>` for a whole verse or
    `quran-<surah>-<ayah>-part` for part of one, with the recited words inside ﴿ ﴾. Run
    `npm run fetch:quran`: the site shows Quran.com's words, never the caption's own.
@@ -217,9 +218,10 @@ a field not listed here is an error.
 | `sources` | list of text | yes | Sources, as shown. |
 | `battleScenarioId` | slug (`a-z`, `0-9`, `-`) |  | Battle replay (`src/battlefield/scenarios`), e.g. `battle-of-badr`. |
 | `battleVideo` | object |  | The battle's narrated video; it opens instead of the replay. Needs `battleScenarioId` (its address) and the folder `content/battle-videos/<id>/` (see "Adding a battle video"). |
-| `battleVideo.provider` | `"youtube"` | yes | Where the video is hosted. Only `youtube` (unlisted, embeddable) for now. |
+| `battleVideo.provider` | `"youtube"` | yes | Where the video is hosted. Only `youtube` (public or unlisted, embeddable) for now. |
 | `battleVideo.id` | text matching `^[A-Za-z0-9_-]{11}$` | yes | The YouTube video id, e.g. `HCQru0jnWeA` from `https://youtu.be/HCQru0jnWeA`. |
 | `battleVideo.durationSec` | integer ≥ 1 | yes | Length in whole seconds, rounded up; every caption must end by then. |
+| `battleVideo.captionsInPicture` | `true` |  | Set when the captions are drawn in the video itself: the player then starts with its own captions off, so they do not show twice. |
 | `route` | list of pair `[number, number]` (at least 2) |  | A route drawn on the map, `[latitude, longitude]` points. |
 
 ### Person: `content/people/<id>.json`
