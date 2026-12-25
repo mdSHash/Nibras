@@ -94,5 +94,11 @@
     "صحيح مسلم",
     "سيرة ابن هشام"
   ],
-  "battleScenarioId": "battle-of-khandaq"
+  "battleScenarioId": "battle-of-khandaq",
+  "battleVideo": {
+    "provider": "youtube",
+    "id": "hkHSS5SUrIE",
+    "durationSec": 242,
+    "captionsInPicture": true
+  }
 }

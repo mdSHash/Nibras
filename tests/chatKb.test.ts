@@ -116,7 +116,7 @@ describe('verbatim guarantees', () => {
     // Recitation-only lines are cited, never restated.
     expect(badr.filter(u => u.verbatimOnly).map(u => u.id)).toEqual(['battle:badr#video:22', 'battle:badr#video:31', 'battle:badr#video:41']);
     // Other battles keep their replay text.
-    expect(kb.units.some(u => u.recordId === 'battle:khandaq' && u.kind === 'battle_narration')).toBe(true);
+    expect(kb.units.some(u => u.recordId === 'battle:khaybar' && u.kind === 'battle_narration')).toBe(true);
   });
 
   it('contains no Latin-script words', () => {

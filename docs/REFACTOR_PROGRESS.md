@@ -3913,3 +3913,23 @@ both passed in the run before); visual 24 passed (with the approved shots); Ligh
 - **Open, for Mostafa:** the film says Quraysh had 700 horsemen (a summary of the Awqaf site) and Ibn Hisham says 200;
   the script has not been reviewed by a scholar; the recitation (al-Minshawi) has a copyright claim on YouTube with no
   effect on viewing; the film shows veiled, unnamed Muslim fighters (PRD 14.4).
+
+#### The Khandaq video (2026-12-25)
+
+- **On YouTube:** `hkHSS5SUrIE`, public on the Nibras channel, with Arabic captions, sources in the description and a
+  thumbnail in Uhud's style («مين وقّف عشرة آلاف؟»). Mostafa answered "No" to YouTube's AI question: the scenes are 3D
+  renders and only the narrator's voice is synthetic, which the credits and the description say.
+- **On the site:** `battle-khandaq` has a `battleVideo` with `captionsInPicture`, so the film replaces the replay in the
+  panel and at `/battle/battle-of-khandaq/`, and its 22 script lines replace the replay's text in the chat KB. Verse
+  33:25 was fetched from Quran.com (`npm run fetch:quran`). The tests' example of a battle without a video is now
+  Khaybar.
+- **Site copies differ from the delivery in two files**, as for Uhud: `transcript.txt` gains the recitation line, and
+  `sources.md` drops the status column (its notes moved into parentheses), spells out the book names, gives the closing
+  verse its line number, and drops the note that 33:25 was missing.
+- **The film and the event text differ, on purpose:** the event says Salman suggested the trench and tells the story of
+  Nuʿaym ibn Masʿud; the film leaves both out because their chains are weak («مرويات غزوة الخندق» pp. 142-143 and
+  380-385). The event text was not changed.
+- **Copyright:** YouTube matched the closing recitation (al-Minshawi, Surat al-Ahzab) and claimed it: no effect on viewing
+  or on the channel, not a strike; it could take the ad income if the channel ever earns.
+- **Open, for Mostafa:** the script has not been reviewed by a scholar; the film shows veiled, unnamed Muslim fighters
+  (PRD 14.4).
