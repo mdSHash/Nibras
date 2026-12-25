@@ -66,7 +66,8 @@ export default function BattleVideoPlayer({
   const [state, dispatch] = useReducer(playerReducer, initialPlayerState);
   const [time, setTime] = useState(0);
   const [muted, setMuted] = useState(false);
-  const [captionsOn, setCaptionsOn] = useState(true);
+  // Off at first when the video already shows its captions, so they never appear twice.
+  const [captionsOn, setCaptionsOn] = useState(!event.battleVideo.captionsInPicture);
   const [isFullscreen, setIsFullscreen] = useState(false);
   const [tapFailed, setTapFailed] = useState(false);
   const tapTimer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);

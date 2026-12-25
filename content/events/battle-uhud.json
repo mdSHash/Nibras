@@ -100,5 +100,11 @@
     "صحيح مسلم",
     "سيرة ابن هشام"
   ],
-  "battleScenarioId": "battle-of-uhud"
+  "battleScenarioId": "battle-of-uhud",
+  "battleVideo": {
+    "provider": "youtube",
+    "id": "ffSMi3b4fFg",
+    "durationSec": 172,
+    "captionsInPicture": true
+  }
 }
