@@ -115,6 +115,18 @@ describe('the Uhud video', () => {
   });
 });
 
+describe('the Khandaq video', () => {
+  it('gives every script line a source, and the recitation the whole verse in Quran.com text', () => {
+    const khandaq = content.battleVideos.find(v => v.eventId === 'battle-khandaq')!;
+    expect(khandaq.lines).toHaveLength(22);
+    expect(khandaq.lines.every(l => l.sources.length > 0)).toBe(true);
+    const recitation = khandaq.captions.filter(c => c.quranKey);
+    expect(recitation.map(c => c.quranKey)).toEqual(['33:25']);
+    expect(recitation[0].text).toBe(`﴿${verses['33:25']}﴾`);
+    expect(khandaq.lines[21].text).toBe(recitation[0].text);
+  });
+});
+
 describe('arabicReferences', () => {
   it('drops notes in parentheses, English notes and an English lead-in', () => {
     expect(
@@ -167,9 +179,9 @@ describe('the video check fails', () => {
 
   it('when the event has a video but no folder, or a folder has no event', () => {
     const copy = structuredClone(raw);
-    copy.battleVideos = copy.battleVideos.map(v => (v.eventId === 'battle-badr' ? { ...v, eventId: 'battle-khandaq' } : v));
+    copy.battleVideos = copy.battleVideos.map(v => (v.eventId === 'battle-badr' ? { ...v, eventId: 'battle-khaybar' } : v));
     expect(messages(copy)).toEqual([
-      'battle-videos/battle-khandaq: no event with this id has a battleVideo',
+      'battle-videos/battle-khaybar: no event with this id has a battleVideo',
       'battle-videos/battle-badr: missing captions.ar.vtt, transcript.txt, sources.md',
     ]);
   });

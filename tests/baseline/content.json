@@ -3314,7 +3314,12 @@
       ],
       "battle": {
         "battleId": "khandaq",
-        "scenarioId": "battle-of-khandaq"
+        "scenarioId": "battle-of-khandaq",
+        "video": {
+          "provider": "youtube",
+          "id": "hkHSS5SUrIE",
+          "captions": "9fa425c7fe16714c"
+        }
       },
       "route": null,
       "narration": {
