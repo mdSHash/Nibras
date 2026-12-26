@@ -3951,5 +3951,9 @@ both passed in the run before); visual 24 passed (with the approved shots); Ligh
 - **The film and the event text differ, on purpose:** the event has «اذهبوا فأنتم الطلقاء», «لا تثريب عليكم اليوم», the bowed
   head, ten thousand fires and Bilal's adhan on the Kaaba; the film leaves them out because no sound connected chain was
   found for them (`sources.md`, and the film's decision log). The event text was not changed.
+- **Copyright:** the same claim as for Khandaq on the closing recitation (al-Minshawi): no effect on viewing or on the
+  channel, not a strike.
+- **The final cut is 3:29** (209 s): Mostafa had the model makers' names taken out of the end credits; they are in the
+  video's description instead, as their CC BY licence asks, and in `sources.md`.
 - **Open, for Mostafa:** the script has not been reviewed by a scholar; the film shows veiled, unnamed Muslim fighters
   (PRD 14.4).
