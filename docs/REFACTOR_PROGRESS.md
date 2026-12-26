@@ -3933,3 +3933,27 @@ both passed in the run before); visual 24 passed (with the approved shots); Ligh
   or on the channel, not a strike; it could take the ad income if the channel ever earns.
 - **Open, for Mostafa:** the script has not been reviewed by a scholar; the film shows veiled, unnamed Muslim fighters
   (PRD 14.4).
+
+#### The conquest of Mecca video (2026-12-26)
+
+- **On YouTube:** `v1U70vMBdEk`, public on the Nibras channel, with Arabic captions, sources and model credits in the
+  description. The thumbnail shows the Kaaba and no people («انتقام ولا عفو؟»), so no rider could be taken for the
+  Prophet ﷺ. Mostafa answered "No" to YouTube's AI question, as for Uhud and Khandaq.
+- **On the site:** `conquest-mecca` has a `battleVideo` with `captionsInPicture`, so the film replaces the replay in the
+  panel and at `/battle/conquest-of-mecca/`, and its 17 script lines replace the replay's text in the chat KB. Surat
+  al-Nasr was already in `content/quran/verses.json`.
+- **Fix in the content check:** Tanzil's copy opens each surah's first verse with the basmala, so a recitation of verse 1
+  could not be matched (110:1 is the first in a video). `quranCueText` now drops it with the KB's `stripBasmala`.
+- **Site copies differ from the delivery in two files**, as for Khandaq: `transcript.txt` has a direction in brackets
+  before each line and the recitation on one line; `sources.md` drops the status column (its notes moved into
+  parentheses), spells out the book names, gives the surah its line number, and points the closing summary (line 16) to
+  the sources of lines 8 and 12.
+- **The film and the event text differ, on purpose:** the event has «اذهبوا فأنتم الطلقاء», «لا تثريب عليكم اليوم», the bowed
+  head, ten thousand fires and Bilal's adhan on the Kaaba; the film leaves them out because no sound connected chain was
+  found for them (`sources.md`, and the film's decision log). The event text was not changed.
+- **Copyright:** the same claim as for Khandaq on the closing recitation (al-Minshawi): no effect on viewing or on the
+  channel, not a strike.
+- **The final cut is 3:29** (209 s): Mostafa had the model makers' names taken out of the end credits; they are in the
+  video's description instead, as their CC BY licence asks, and in `sources.md`.
+- **Open, for Mostafa:** the script has not been reviewed by a scholar; the film shows veiled, unnamed Muslim fighters
+  (PRD 14.4).

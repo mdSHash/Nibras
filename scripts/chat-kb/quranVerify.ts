@@ -43,7 +43,7 @@ function canonicalUthmani(text: string): string {
     .trim();
 }
 
-function stripBasmala(verseOne: string): string {
+export function stripBasmala(verseOne: string): string {
   const words = verseOne.split(' ');
   const firstFour = words.slice(0, 4).join(' ').replace(/[ً-ٰٟـ]/g, '').replace(/ٱ/g, 'ا');
   return firstFour === 'بسم الله الرحمن الرحيم' ? words.slice(4).join(' ') : verseOne;
