@@ -89,5 +89,11 @@
     "سيرة ابن هشام",
     "الرحيق المختوم"
   ],
-  "battleScenarioId": "conquest-of-mecca"
+  "battleScenarioId": "conquest-of-mecca",
+  "battleVideo": {
+    "provider": "youtube",
+    "id": "v1U70vMBdEk",
+    "durationSec": 214,
+    "captionsInPicture": true
+  }
 }

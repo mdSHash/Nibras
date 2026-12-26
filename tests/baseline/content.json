@@ -4022,7 +4022,12 @@
       ],
       "battle": {
         "battleId": "fath-makkah",
-        "scenarioId": "conquest-of-mecca"
+        "scenarioId": "conquest-of-mecca",
+        "video": {
+          "provider": "youtube",
+          "id": "v1U70vMBdEk",
+          "captions": "425015b7846123b0"
+        }
       },
       "route": null,
       "narration": {

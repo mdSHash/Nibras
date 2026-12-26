@@ -127,6 +127,19 @@ describe('the Khandaq video', () => {
   });
 });
 
+describe('the conquest of Mecca video', () => {
+  it('gives every script line a source, and the recitation the whole surah in Quran.com text', () => {
+    const mecca = content.battleVideos.find(v => v.eventId === 'conquest-mecca')!;
+    expect(mecca.lines).toHaveLength(17);
+    expect(mecca.lines.every(l => l.sources.length > 0)).toBe(true);
+    const recitation = mecca.captions.filter(c => c.quranKey);
+    // 110:1 is a surah's first verse: Tanzil's copy opens with the basmala, the verse does not.
+    expect(recitation.map(c => c.quranKey)).toEqual(['110:1', '110:2', '110:3']);
+    expect(recitation.map(c => c.text)).toEqual(['110:1', '110:2', '110:3'].map(key => `﴿${verses[key]}﴾`));
+    expect(mecca.lines[16].text).toBe(recitation.map(c => c.text).join(' '));
+  });
+});
+
 describe('arabicReferences', () => {
   it('drops notes in parentheses, English notes and an English lead-in', () => {
     expect(

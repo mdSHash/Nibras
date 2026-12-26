@@ -22,7 +22,7 @@ import { join } from 'node:path';
 import type { GeneratedBattleVideo, VideoCaption, VideoScriptLine } from '../../shared/battleVideo';
 import type { ContentEvent } from '../../shared/contentSchema';
 import { checkCueTiming, parseVtt, type VttCue } from '../../shared/webvtt';
-import { buildSurahIndex, letterBases, loadTanzil, verifyInlineQuote, type VerseMap } from '../chat-kb/quranVerify';
+import { buildSurahIndex, letterBases, loadTanzil, stripBasmala, verifyInlineQuote, type VerseMap } from '../chat-kb/quranVerify';
 import type { ContentIssue } from './store';
 
 export const VIDEO_FILES = ['captions.ar.vtt', 'transcript.txt', 'sources.md'] as const;
@@ -130,7 +130,10 @@ export function quranCueText(
 
   // Align by words: the caption against Tanzil's ordinary-script verse, whose
   // words are Quran.com's words one for one.
-  const reference = words(simple.get(quranKey) ?? '');
+  // Tanzil opens verse 1 with the basmala, which is not part of the verse.
+  const tanzilVerse = simple.get(quranKey) ?? '';
+  const hasBasmala = ayah === '1' && surah !== '1' && surah !== '9';
+  const reference = words(hasBasmala ? stripBasmala(tanzilVerse) : tanzilVerse);
   const tokens = quranCom.split(' ');
   const wordAt = tokens.flatMap((token, i) => (letterBases(token) === '' ? [] : [i]));
   if (wordAt.length !== reference.length) {
